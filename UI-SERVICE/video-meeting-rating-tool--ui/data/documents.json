@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "id": 1
+    },
+    {
+      "id": 2
+    },
+    {
+      "{\"uploaded-file\":{}}": "",
+      "id": 3
+    },
+    {
+      "{}": "",
+      "id": 4
+    },
+    {
+      "id": 5
+    },
+    {
+      "id": 6
+    },
+    {
+      "WEBVTT\r\n\r\n1\r\n00:00:03.060 --> 00:00:09.600\r\nSebastian Puerta Hincapie: This is a sample recording. Let me make sure the captions are on. The captions are on\r\n\r\n2\r\n00:00:10.300 --> 00:00:12.460\r\nSebastian Puerta Hincapie: all right. I'm going to stop the recording now.\r\n\r\n": "",
+      "id": 7
+    },
+    {
+      "{\"name\":\"GMT20230916-040644_Recording.transcript (1).vtt\",\"text\":{}}": "",
+      "id": 8
+    },
+    {
+      "{}": "",
+      "id": 9
+    }
+  ]
+}

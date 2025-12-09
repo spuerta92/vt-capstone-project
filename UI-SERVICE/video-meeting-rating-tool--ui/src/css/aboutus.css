@@ -1,0 +1,65 @@
+.aboutus-component{
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+}
+.aboutus-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch; 
+    overflow: auto;
+    flex-wrap: wrap;
+    flex-flow: wrap;
+
+  }
+  
+  .aboutus-section {
+    flex: 1; 
+    padding: 0;
+    height:300px;
+    width: 650px;
+    background-image: linear-gradient(to right, purple, black);
+    margin: 1em 2em 1em 2em;
+    padding: 2em;
+    font-family: var(--default-font-family);
+    width: 70%;
+  }
+  
+  .aboutus-section-content {
+    margin-top: 2em;
+    font-size: 1rem;
+    color: whitesmoke;
+    text-align: center;
+  }
+
+
+
+  .aboutus-image1,
+  .aboutus-image2 {
+    width: 100%;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    transform: scale(0.35); /* Scale about 50% */
+    position: relative;
+    bottom:130px
+  }
+  
+
+  
+  ul {
+    list-style-type: none;
+    padding: 0; /* Remove default padding */
+    position: relative;
+    bottom: 290px;
+  }
+  
+  li {
+    white-space: nowrap; /* Keep the text on one line */
+  }
+  
+  .action-button:hover{
+    background-color: purple;
+    color:white;
+  }

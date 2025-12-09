@@ -1,0 +1,25 @@
+{
+    "users": [
+        {
+            "name": "Sebastian",
+            "role": "Developer",
+            "username": "puertahincapies",
+            "password": "helloworld123"
+
+        },
+        {
+            "name": "Scott",
+            "role": "Developer",
+            "username": "scott1",
+            "password": "helloworld123"
+
+        },
+        {
+            "name": "James",
+            "role": "Developer",
+            "username": "james1",
+            "password": "helloworld123"
+
+        }
+    ]
+}

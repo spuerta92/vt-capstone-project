@@ -1,0 +1,48 @@
+// USING GHERKIN BDD FORMAT
+GIVEN: Pre-conditional / Initial steps
+WHEN: Action steps
+THEN: Validation steps
+
+Scenario: User SignUp
+Given I navigate to the signup screen
+	And I am a new user
+When I enter my user details
+	And I submit
+Then My user account is successfully created
+	And I am routed to the login screen
+	
+Scenario: User Login
+Given I navigate to the login screen
+	And I am a registered user
+When I enter my credentials
+	And I submit
+Then I am successfully logged in
+	And I am redirected to the home screen
+	
+Scenario: Upload
+Given I am a host user
+	And I navigate to the upload screen
+When I enter the meeting details
+	And I click on save
+Then The meeting details are saved
+When I click on the manual option to upload the transcript
+	And I upload a transcript file
+	And I click on upload
+Then I see an option to generate quiz
+When I click on generate quiz
+Then I see an option to show quiz
+When I click on show quiz
+Then I am routed to the generated quiz screen
+
+Scenario: Generate Quiz
+Given I am a host user
+	And I am on the generated quiz screen
+When I answer all the multiple choice questions
+	And I click on submit
+Then The quiz is submitted
+	And The quiz is shown but cannot be updated
+When I click on download quiz
+Then The quiz is download in PDF format
+When I click on email
+Then The quiz is sent to all the meeting attendee emails provided on the upload screen
+
